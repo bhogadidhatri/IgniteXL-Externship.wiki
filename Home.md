@@ -22,3 +22,6 @@ Here's the loom link to view my final presentation on Xander.
 
 https://www.loom.com/share/ca990659ef554175b89aa1168f8792d0?sid=b891a02d-e34b-4f97-a582-3b332f312305
 
+Here's my Portfolio link
+
+https://public.extern.com/portfolio/a4a20538fa0628a9c3c1177a0ab0c048c4bb5974/29102
