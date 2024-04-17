@@ -14,3 +14,8 @@ Week 3: Final Deliverable Submission
 In the concluding week, I presented the final version of my 3-page investment summary and delivered a compelling 3-minute video presentation of the deal. This marked the successful conclusion of the externship lab.
 
 This program offers a unique opportunity to contribute to IgniteXL's mission while gaining valuable insights and skills in venture capital and startup evaluation. 
+
+Here's the loom link to view my final presentation on Xander.
+
+https://www.loom.com/share/ca990659ef554175b89aa1168f8792d0?sid=b891a02d-e34b-4f97-a582-3b332f312305
+
